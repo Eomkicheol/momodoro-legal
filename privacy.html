@@ -50,7 +50,8 @@
 </ul>
 <p>
   이 정보는 앱 전용 저장소에 있습니다. 워치 페이스 컴플리케이션과 잠금 화면 위젯이 읽어야 하는
-  <strong>최소 요약</strong>(현재 단계, 시작·종료 시각, 오늘 완료한 횟수)만 앱과 위젯이 공유하는
+  <strong>최소 요약</strong>(현재 단계, 시작·종료 시각, 일시정지된 경우 남은 시간, 오늘 완료한 횟수,
+  타이머 길이와 하루 목표)만 앱과 위젯이 공유하는
   App Group 컨테이너에 따로 저장되며, <strong>여기에는 할 일 이름이 들어가지 않습니다.</strong>
 </p>
 <p>이 정보는 앱을 삭제하면 함께 사라집니다.</p>
@@ -138,7 +139,8 @@
   <li>The end time and paused state of a running timer</li>
 </ul>
 <p class="en">
-  A <strong>minimal summary</strong> (current phase, start and end time, sessions completed today) is
+  A <strong>minimal summary</strong> (current phase, start and end time, remaining time when paused,
+  sessions completed today, timer lengths and daily goal) is
   kept in an App Group container so the watch face complication and the Lock Screen widget can read it.
   <strong>Task names are not included in that summary.</strong> Deleting the app removes all of this.
 </p>
